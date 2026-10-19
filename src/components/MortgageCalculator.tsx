@@ -31,7 +31,7 @@ export default function MortgageCalculator() {
       <Heading title="Mortgage Calculator" />
       <div className="flex flex-col items-center justify-center gap-3">
         <LabelInput
-          name="Loan Amount (INR):"
+          title="Loan Amount (INR):"
           id="loanAmount"
           type="number"
           value={amount}
@@ -40,7 +40,7 @@ export default function MortgageCalculator() {
           }
         />
         <LabelInput
-          name="Annual Interest Rate (%):"
+          title="Annual Interest Rate (%):"
           id="interest"
           type="number"
           value={annualInterest}
@@ -49,7 +49,7 @@ export default function MortgageCalculator() {
           }
         />
         <LabelInput
-          name="Loan Term (Years):"
+          title="Loan Term (Years):"
           id="term"
           type="number"
           value={term}

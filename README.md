@@ -35,13 +35,14 @@ npm test
 
 ## Components
 
-| #   | Component                 | Concepts Practised                    |
-| --- | ------------------------- | ------------------------------------- |
-| 1   | Password Strength Checker | State management, validation          |
-| 2   | URL Validator             | Input validation, regular expressions |
-| 3   | Chips Input               | Controlled inputs, keyboard events    |
-| 4   | Progress Bar              | State updates, conditional styling    |
-| 5   | Accordion                 | Props, state management               |
-| 6   | EMI Calculator            | Form handling, calculations           |
-| 7   | Recipe Filter             | Array methods, filtering              |
-| 8   | Back to Top               | Scroll events, React hooks            |
+| #   | Component                 |
+| --- | ------------------------- |
+| 1   | Password Strength Checker |
+| 2   | URL Validator             |
+| 3   | Chips Input               |
+| 4   | Progress Bar              |
+| 5   | Accordion                 |
+| 6   | EMI Calculator            |
+| 7   | Recipe Filter             |
+| 8   | Back to Top               |
+| 9   | Copy to Clipboard         |

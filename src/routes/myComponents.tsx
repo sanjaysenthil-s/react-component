@@ -7,6 +7,8 @@ import DarkModeToggle from "../components/DarkModeToggl";
 import URLValidator from "../components/URLValidator";
 import RecepieFilter from "../components/RecipeFilter";
 import BackToTop from "../components/BackToTop";
+import CopyClipboard from "../components/CopyClipboard";
+import ContactForm from "../components/ContactForm";
 
 export const myComponents = [
   {
@@ -53,5 +55,15 @@ export const myComponents = [
     name: "Back To Top",
     path: "back-to-top",
     element: <BackToTop />,
+  },
+  {
+    name: "CopyClipboard",
+    path: "copy-to-clipboard",
+    element: <CopyClipboard />,
+  },
+  {
+    name: "ContactForm",
+    path: "contact-form",
+    element: <ContactForm />,
   },
 ];
