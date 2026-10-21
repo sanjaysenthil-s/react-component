@@ -5,6 +5,7 @@ interface LabelInputProps extends React.InputHTMLAttributes<HTMLInputElement> {
   onChange?: (e: React.ChangeEvent<HTMLInputElement>) => void;
   className?: string;
   title: string;
+  id?: string;
 }
 
 export default function LabelInput(props: LabelInputProps) {
@@ -17,6 +18,7 @@ export default function LabelInput(props: LabelInputProps) {
         )}
         value={props.value}
         onChange={props.onChange}
+        id={props.id}
       />
     </div>
   );

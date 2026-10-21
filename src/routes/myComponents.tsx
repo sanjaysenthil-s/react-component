@@ -9,6 +9,7 @@ import RecepieFilter from "../components/RecipeFilter";
 import BackToTop from "../components/BackToTop";
 import CopyClipboard from "../components/CopyClipboard";
 import ContactForm from "../components/ContactForm";
+import ZigzagString from "../components/ZigzagString";
 
 export const myComponents = [
   {
@@ -65,5 +66,10 @@ export const myComponents = [
     name: "ContactForm",
     path: "contact-form",
     element: <ContactForm />,
+  },
+  {
+    name: "ZigzagString",
+    path: "zigzag-string",
+    element: <ZigzagString />,
   },
 ];

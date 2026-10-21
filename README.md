@@ -46,3 +46,5 @@ npm test
 | 7   | Recipe Filter             |
 | 8   | Back to Top               |
 | 9   | Copy to Clipboard         |
+| 10  | Contact Form              |
+| 11  | Array to Zigzag string    |
