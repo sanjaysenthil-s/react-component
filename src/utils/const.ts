@@ -1,4 +1,4 @@
-import type { RecipeDataProps } from "./props";
+import type { RecipeDataProps, TooltipProps } from "./props";
 
 export const hasUpperCase = /[A-Z]/;
 export const hasLowerCase = /[a-z]/;
@@ -109,3 +109,17 @@ export const recipesData: RecipeDataProps[] = [
   },
 ];
 export const Recipieratings: string[] = ["4.0+", "4.3+", "4.5+", "4.7+", "4.9"];
+
+export const tooltipIcons: TooltipProps[] = [
+  { emoji: "🏠", label: "Home" },
+  { emoji: "📧", label: "Email" },
+  { emoji: "⚙️", label: "Settings" },
+];
+
+export const guessTheNumberFeedback = {
+  correct: (x: number) =>
+    `Congratulations! You guessed the number in ${x} attempts.`,
+  lesser: "Too low! Try again.",
+  greater: "Too high! Try again.",
+  invalid: "Please enter a number between 1 and 100.",
+};

@@ -40,7 +40,7 @@ export default function RecepieFilter() {
       <div className="flex  flex-wrap gap-5">
         {data.map((item: RecipeDataProps) => (
           <div
-            className="flex flex-col items-center justify-center w-64 p-3 border border-gray-200 gap-2 rounded-2xl shadow-2xl "
+            className="flex flex-col items-center justify-center w-64 p-3 bg-white border border-gray-200 gap-2 rounded-2xl shadow-2xl "
             key={item.name}
           >
             <img

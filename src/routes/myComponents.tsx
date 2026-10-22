@@ -1,15 +1,22 @@
-import Accordian from "../components/Accordian";
-import ChipsInput from "../components/ChipsInput";
-import MortgageCalculator from "../components/MortgageCalculator";
-import PasswordStrengthChecker from "../components/PasswordStrengthChecker";
-import ProgressBar from "../components/ProgressBar";
-import DarkModeToggle from "../components/DarkModeToggl";
-import URLValidator from "../components/URLValidator";
-import RecepieFilter from "../components/RecipeFilter";
-import BackToTop from "../components/BackToTop";
-import CopyClipboard from "../components/CopyClipboard";
-import ContactForm from "../components/ContactForm";
-import ZigzagString from "../components/ZigzagString";
+import {
+  Accordian,
+  Autosave,
+  BackToTop,
+  BlogPosts,
+  ChipsInput,
+  ContactForm,
+  CopyClipboard,
+  DarkModeToggle,
+  GuessTheNumber,
+  LeapYear,
+  MortgageCalculator,
+  PasswordStrengthChecker,
+  ProgressBar,
+  RecepieFilter,
+  Tooltip,
+  URLValidator,
+  ZigzagString,
+} from "../components";
 
 export const myComponents = [
   {
@@ -58,18 +65,43 @@ export const myComponents = [
     element: <BackToTop />,
   },
   {
-    name: "CopyClipboard",
+    name: "Copy to Clipboard",
     path: "copy-to-clipboard",
     element: <CopyClipboard />,
   },
   {
-    name: "ContactForm",
+    name: "Contact-Form",
     path: "contact-form",
     element: <ContactForm />,
   },
   {
-    name: "ZigzagString",
+    name: "Zigzag String",
     path: "zigzag-string",
     element: <ZigzagString />,
+  },
+  {
+    name: "Auto Save Input",
+    path: "auto-save-input",
+    element: <Autosave />,
+  },
+  {
+    name: "Tooltip",
+    path: "tooltip",
+    element: <Tooltip />,
+  },
+  {
+    name: "Guess the Number",
+    path: "guess-the-number",
+    element: <GuessTheNumber />,
+  },
+  {
+    name: "Leap Year Checker",
+    path: "leap-year-checker",
+    element: <LeapYear />,
+  },
+  {
+    name: "Blog Posts",
+    path: "blog-posts",
+    element: <BlogPosts />,
   },
 ];

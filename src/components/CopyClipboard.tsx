@@ -32,7 +32,7 @@ export default function CopyClipboard() {
       <Heading title="Copy to Clipboard" />
       <div className="flex flex-col items-center justify-center">
         <p>Click the button to copy the text</p>
-        <div className="flex flex-row justify-center gap-3 border-2 border-gray-200 p-5 mt-2 rounded">
+        <div className="flex flex-row justify-center gap-3 bg-white shadow-2xl border-2 border-gray-200 p-5 mt-2 rounded">
           <LabelInput
             title="Enter your text:"
             placeholder="Type Something"

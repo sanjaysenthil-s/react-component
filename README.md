@@ -48,3 +48,8 @@ npm test
 | 9   | Copy to Clipboard         |
 | 10  | Contact Form              |
 | 11  | Array to Zigzag string    |
+| 12  | Auto Save Input           |
+| 13  | Tooltip                   |
+| 14  | Guess the Number          |
+| 15  | Leap Year Checker         |
+| 16  | Blog Posts                |

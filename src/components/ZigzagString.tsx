@@ -24,7 +24,7 @@ export default function ZigzagString() {
     setData("");
   };
   return (
-    <div className="flex flex-col items-center justify-center bg-[#e5ecf6] gap-2 p-2 relative left-64 rounded-2xl w-1/2">
+    <div className="flex flex-col items-center justify-center bg-white gap-2 p-2 relative left-64 rounded-2xl w-1/2 shadow-2xl">
       <Heading title="Array to Zigzag String" className="text-black" />
       <input
         type="text"

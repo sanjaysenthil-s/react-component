@@ -1,15 +1,20 @@
 // import { useState } from "react";
+import useToggle from "@/hooks/useToggele";
 import Heading from "./shared/Heading";
+import { Switch } from "./ui/switch";
 
 export default function DarkModeToggle() {
   // const [isDark, setIsDark] = useState<boolean>(false);
+  const [value, toggle] = useToggle();
   return (
     <>
       <Heading title="Dark Mode Toggle" />
-      {/* <label htmlFor="switch" className="relative inline-block w-15 h-9">
-        <input id="switch" type="checkbox" className="border-2" />
-        <span className="rounded-4xl"></span>
-      </label> */}
+      <Switch
+        checked={value}
+        onCheckedChange={toggle}
+        // style={{ width: "40px", height: "20px" }}
+        className="size-20"
+      />
     </>
   );
 }

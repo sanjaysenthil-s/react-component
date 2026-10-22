@@ -6,3 +6,8 @@ export interface RecipeDataProps {
   rating: number;
   reviewCount: number;
 }
+
+export interface TooltipProps {
+  emoji: string;
+  label: string;
+}
