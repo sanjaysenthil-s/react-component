@@ -53,3 +53,6 @@ npm test
 | 14  | Guess the Number          |
 | 15  | Leap Year Checker         |
 | 16  | Blog Posts                |
+| 16  | Read More Toggle          |
+| 16  | Acronym Generator         |
+| 16  | Character Count           |
