@@ -53,6 +53,10 @@ npm test
 | 14  | Guess the Number          |
 | 15  | Leap Year Checker         |
 | 16  | Blog Posts                |
-| 16  | Read More Toggle          |
-| 16  | Acronym Generator         |
-| 16  | Character Count           |
+| 17  | Read More Toggle          |
+| 18  | Acronym Generator         |
+| 19  | Character Count           |
+| 20  | Dynamic Greetings         |
+| 21  | Get WeekDay               |
+| 22  | Authentication            |
+| 23  | Color Explorer            |

@@ -18,3 +18,7 @@ export { default as BlogPosts } from "./BlogPosts";
 export { default as ReadMoreToggle } from "./ReadMoreToggle";
 export { default as AcronymGenerator } from "./AcronymGenerator";
 export { default as CharacterCount } from "./CharacterCount";
+export { default as Greetings } from "./Greetings";
+export { default as GetWeekDay } from "./GetWeekday";
+export { default as Authentication } from "./Authentication";
+export { default as ColorExplorer } from "./ColorExplorer";

@@ -101,4 +101,24 @@ export const myComponents = [
     path: "character-count",
     element: <Components.CharacterCount />,
   },
+  {
+    name: "Dynamic Greetings",
+    path: "dynamic-greetings",
+    element: <Components.Greetings />,
+  },
+  {
+    name: "Get Week Day",
+    path: "get-week-day",
+    element: <Components.GetWeekDay />,
+  },
+  {
+    name: "Authentication",
+    path: "authenication",
+    element: <Components.Authentication />,
+  },
+  {
+    name: "Color Explorer",
+    path: "color-explorer",
+    element: <Components.ColorExplorer />,
+  },
 ];
