@@ -22,3 +22,6 @@ export { default as Greetings } from "./Greetings";
 export { default as GetWeekDay } from "./GetWeekday";
 export { default as Authentication } from "./Authentication";
 export { default as ColorExplorer } from "./ColorExplorer";
+export { default as TogglePassword } from "./TogglePassword";
+export { default as TabSwitcher } from "./TabSwitcher";
+export { default as Counter } from "./Counter";

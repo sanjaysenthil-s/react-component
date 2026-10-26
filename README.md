@@ -60,3 +60,6 @@ npm test
 | 21  | Get WeekDay               |
 | 22  | Authentication            |
 | 23  | Color Explorer            |
+| 24  | Toggle Password           |
+| 25  | Tab Switcher              |
+| 26  | Counter                   |

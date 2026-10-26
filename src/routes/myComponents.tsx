@@ -121,4 +121,19 @@ export const myComponents = [
     path: "color-explorer",
     element: <Components.ColorExplorer />,
   },
+  {
+    name: "Toggle Password",
+    path: "toggle-password",
+    element: <Components.TogglePassword />,
+  },
+  {
+    name: "Tab Switcher",
+    path: "tab-switcher",
+    element: <Components.TabSwitcher />,
+  },
+  {
+    name: "Counter",
+    path: "counter",
+    element: <Components.Counter />,
+  },
 ];
