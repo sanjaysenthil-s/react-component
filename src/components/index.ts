@@ -25,3 +25,5 @@ export { default as ColorExplorer } from "./ColorExplorer";
 export { default as TogglePassword } from "./TogglePassword";
 export { default as TabSwitcher } from "./TabSwitcher";
 export { default as Counter } from "./Counter";
+export { default as AgeCalculator } from "./AgeCalculator";
+export { default as TodoList } from "./TodoList";

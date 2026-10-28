@@ -63,3 +63,5 @@ npm test
 | 24  | Toggle Password           |
 | 25  | Tab Switcher              |
 | 26  | Counter                   |
+| 27  | Age Calculator            |
+| 28  | Todo List                 |

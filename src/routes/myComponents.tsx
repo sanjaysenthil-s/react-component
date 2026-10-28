@@ -136,4 +136,14 @@ export const myComponents = [
     path: "counter",
     element: <Components.Counter />,
   },
+  {
+    name: "Age Calculator",
+    path: "age-calculator",
+    element: <Components.AgeCalculator />,
+  },
+  {
+    name: "TodoList",
+    path: "todo-list",
+    element: <Components.TodoList />,
+  },
 ];
