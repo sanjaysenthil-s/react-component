@@ -146,4 +146,14 @@ export const myComponents = [
     path: "todo-list",
     element: <Components.TodoList />,
   },
+  {
+    name: "Stopwatch",
+    path: "stopwatch",
+    element: <Components.Stopwatch />,
+  },
+  {
+    name: "Billing Counter System",
+    path: "billing-counter",
+    element: <Components.BillingCounter />,
+  },
 ];

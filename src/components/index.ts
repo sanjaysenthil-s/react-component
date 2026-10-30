@@ -27,3 +27,5 @@ export { default as TabSwitcher } from "./TabSwitcher";
 export { default as Counter } from "./Counter";
 export { default as AgeCalculator } from "./AgeCalculator";
 export { default as TodoList } from "./TodoList";
+export { default as Stopwatch } from "./Stopwatch";
+export { default as BillingCounter } from "./BillingCounter";
