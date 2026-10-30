@@ -156,4 +156,9 @@ export const myComponents = [
     path: "billing-counter",
     element: <Components.BillingCounter />,
   },
+  {
+    name: "Resizable Split Panel",
+    path: "resizable-split-panel",
+    element: <Components.ResizableSplitPanel />,
+  },
 ];

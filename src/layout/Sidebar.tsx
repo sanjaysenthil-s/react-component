@@ -7,7 +7,7 @@ import { myComponents } from "../routes/myComponents";
 export default function Sidebar() {
   const [open, setOpen] = useState<boolean>(false);
   return (
-    <aside className=" sticky top-0 h-dvh w-64 shrink-0 bg-slate-800 text-white shadow-2xl border-2 border-transparent p-8">
+    <aside className=" sticky top-0 h-dvh w-64 shrink-0 bg-slate-800 text-white shadow-2xl border-2 border-transparent p-8 overflow-auto scrollbar-thin">
       <SSLogo />
       <nav className="flex flex-col items-start justify-center gap-2">
         <NavLink
