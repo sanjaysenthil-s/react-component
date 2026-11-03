@@ -161,4 +161,9 @@ export const myComponents = [
     path: "resizable-split-panel",
     element: <Components.ResizableSplitPanel />,
   },
+  {
+    name: "KanbanBoard",
+    path: "kanbanboard",
+    element: <Components.KanbanBoard />,
+  },
 ];

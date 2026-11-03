@@ -30,3 +30,4 @@ export { default as TodoList } from "./TodoList";
 export { default as Stopwatch } from "./Stopwatch";
 export { default as BillingCounter } from "./BillingCounter";
 export { default as ResizableSplitPanel } from "./ResizableSplitPanel";
+export { default as KanbanBoard } from "./KanbanBoard";

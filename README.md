@@ -68,3 +68,4 @@ npm test
 | 29  | Stop watch                |
 | 30  | Billing Counter System    |
 | 31  | Resizable Split Panel     |
+| 32  | Kanban Board              |
