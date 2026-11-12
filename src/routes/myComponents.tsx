@@ -166,4 +166,9 @@ export const myComponents = [
     path: "kanbanboard",
     element: <Components.KanbanBoard />,
   },
+  {
+    name: "ImageCarousel",
+    path: "image-carousel",
+    element: <Components.ImageCarousel />,
+  },
 ];
