@@ -171,4 +171,9 @@ export const myComponents = [
     path: "image-carousel",
     element: <Components.ImageCarousel />,
   },
+  {
+    name: "PaginatedBookmarkList",
+    path: "paginated-bookmark-list",
+    element: <Components.PaginatedBookmarkList />,
+  },
 ];

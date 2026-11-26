@@ -70,3 +70,4 @@ npm test
 | 31  | Resizable Split Panel     |
 | 32  | Kanban Board              |
 | 33  | Image Carousel            |
+| 34  | Pagination With Bookmark  |
