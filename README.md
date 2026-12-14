@@ -71,3 +71,5 @@ npm test
 | 32  | Kanban Board              |
 | 33  | Image Carousel            |
 | 34  | Pagination With Bookmark  |
+| 35  | Transfer List             |
+| 36  | Autocomplete Search       |

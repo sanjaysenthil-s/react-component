@@ -33,3 +33,5 @@ export { default as ResizableSplitPanel } from "./ResizableSplitPanel";
 export { default as KanbanBoard } from "./KanbanBoard";
 export { default as ImageCarousel } from "./ImageCarousel";
 export { default as PaginatedBookmarkList } from "./PaginatedBookmarkList";
+export { default as TransferList } from "./TransferList";
+export { default as AutocompleteSearch } from "./AutocompleteSearch";

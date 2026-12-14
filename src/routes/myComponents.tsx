@@ -176,4 +176,14 @@ export const myComponents = [
     path: "paginated-bookmark-list",
     element: <Components.PaginatedBookmarkList />,
   },
+  {
+    name: "TransferList",
+    path: "transfer-list",
+    element: <Components.TransferList />,
+  },
+  {
+    name: "Autocomplete Search",
+    path: "AutocompleteSearch",
+    element: <Components.AutocompleteSearch />,
+  },
 ];

@@ -5,5 +5,6 @@ export default function usePrevious(value: number) {
   useEffect(() => {
     ref.current = value;
   }, [value]);
+  // eslint-disable-next-line react-hooks/refs
   return ref.current;
 }
