@@ -183,7 +183,12 @@ export const myComponents = [
   },
   {
     name: "Autocomplete Search",
-    path: "AutocompleteSearch",
+    path: "autocompleteSearch",
     element: <Components.AutocompleteSearch />,
+  },
+  {
+    name: "Star Rating",
+    path: "star-rating",
+    element: <Components.StarRating />,
   },
 ];

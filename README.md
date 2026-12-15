@@ -73,3 +73,4 @@ npm test
 | 34  | Pagination With Bookmark  |
 | 35  | Transfer List             |
 | 36  | Autocomplete Search       |
+| 37  | Star Rating               |

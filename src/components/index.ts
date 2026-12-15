@@ -35,3 +35,4 @@ export { default as ImageCarousel } from "./ImageCarousel";
 export { default as PaginatedBookmarkList } from "./PaginatedBookmarkList";
 export { default as TransferList } from "./TransferList";
 export { default as AutocompleteSearch } from "./AutocompleteSearch";
+export { default as StarRating } from "./Starrating";

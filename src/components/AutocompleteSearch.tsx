@@ -1,22 +1,21 @@
 import React, { useEffect, useRef, useState } from "react";
 import Heading from "./shared/Heading";
 
-const users: string[] = [
-  "Sanjay",
-  "Rahul",
-  "Arun",
-  "Vijay",
-  "Karthik",
-  "Praveen",
-  "Suresh",
-  "Ramesh",
-  "Surya",
-  "Deepak",
-];
+const fetchData = async (input: string) => {
+  const getadata = await fetch(
+    `https://dummyjson.com/products/search?q=${input}`,
+  );
+  const data = await getadata.json();
+  return data;
+};
+
+interface Result {
+  products: { title: string }[];
+}
 
 export default function AutocompleteSearch() {
   const [value, setValue] = useState<string>("");
-  const [result, setResult] = useState<string[]>([]);
+  const [result, setResult] = useState<Result>({ products: [] });
   const containerRef = useRef<HTMLDivElement>(null);
   const [showSugestions, setShowSuggestions] = useState(false);
 
@@ -35,14 +34,11 @@ export default function AutocompleteSearch() {
   });
 
   useEffect(() => {
-    const timer = setTimeout(() => {
-      const filter = users.filter((el) =>
-        el.toLocaleLowerCase().includes(value.trim().toLocaleLowerCase()),
-      );
-
-      setResult(filter);
+    const timer = setTimeout(async () => {
+      const result = await fetchData(value);
+      setResult(result);
       setShowSuggestions(true);
-    }, 300);
+    }, 1000);
     return () => {
       clearTimeout(timer);
     };
@@ -55,7 +51,7 @@ export default function AutocompleteSearch() {
 
   const handleClear = () => {
     setValue("");
-    setResult([]);
+    setResult({ products: [] });
     setShowSuggestions(false);
   };
   return (
@@ -81,10 +77,10 @@ export default function AutocompleteSearch() {
 
         {showSugestions &&
           value.length > 0 &&
-          (result.length > 0 ? (
-            result.map((el, i) => (
-              <p key={i} onClick={() => handleSearch(el)}>
-                {el}
+          (result?.products?.length > 0 ? (
+            result?.products.map((el, i) => (
+              <p key={i} onClick={() => handleSearch(el.title)}>
+                {el.title}
               </p>
             ))
           ) : (
