@@ -36,3 +36,5 @@ export { default as PaginatedBookmarkList } from "./PaginatedBookmarkList";
 export { default as TransferList } from "./TransferList";
 export { default as AutocompleteSearch } from "./AutocompleteSearch";
 export { default as StarRating } from "./Starrating";
+export { default as SortableList } from "./SortableList";
+export { default as WordCounter } from "./WordCounter";

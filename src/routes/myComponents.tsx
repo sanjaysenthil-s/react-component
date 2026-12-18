@@ -191,4 +191,14 @@ export const myComponents = [
     path: "star-rating",
     element: <Components.StarRating />,
   },
+  {
+    name: "SortableList",
+    path: "sortable-list",
+    element: <Components.SortableList />,
+  },
+  {
+    name: "WordCounter",
+    path: "word-counter",
+    element: <Components.WordCounter />,
+  },
 ];

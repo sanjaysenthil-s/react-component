@@ -1,10 +1,4 @@
-import {
-  hasLowerCase,
-  hasNumber,
-  hasSpecialChar,
-  hasUpperCase,
-  urlRegex,
-} from "./const";
+import { hasLowerCase, hasNumber, hasSpecialChar, hasUpperCase } from "./const";
 
 export const checkPasswordStrength = (password: string): string => {
   if (password.length === 0) {
@@ -28,9 +22,4 @@ export const checkPasswordStrength = (password: string): string => {
   } else {
     return "Weak Password";
   }
-};
-
-export const urlValidation = (url: string): boolean => {
-  const urlPattern = urlRegex;
-  return urlPattern.test(url);
 };

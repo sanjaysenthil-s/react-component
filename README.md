@@ -74,3 +74,5 @@ npm test
 | 35  | Transfer List             |
 | 36  | Autocomplete Search       |
 | 37  | Star Rating               |
+| 38  | Sorting List              |
+| 39  | Word Counter              |

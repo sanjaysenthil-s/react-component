@@ -1,13 +1,13 @@
 import { useState } from "react";
 import Heading from "./shared/Heading";
-import { urlValidation } from "../utils/helper";
+import { urlRegex } from "@/utils/const";
 
 export default function URLValidator() {
   const [url, setUrl] = useState<string>("");
   const [isValidUrl, setIsValidUrl] = useState<boolean | null>(null);
   const handleUrlValidation = (e: React.ChangeEvent<HTMLInputElement>) => {
     const value = e.target.value;
-    const validateURL = urlValidation(value);
+    const validateURL = urlRegex.test(value);
     setUrl(value);
     setIsValidUrl(validateURL);
   };
