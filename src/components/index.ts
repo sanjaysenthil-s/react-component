@@ -38,3 +38,4 @@ export { default as AutocompleteSearch } from "./AutocompleteSearch";
 export { default as StarRating } from "./Starrating";
 export { default as SortableList } from "./SortableList";
 export { default as WordCounter } from "./WordCounter";
+export { default as FileExplorer } from "./FileExplorer";

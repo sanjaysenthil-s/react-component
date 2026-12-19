@@ -201,4 +201,9 @@ export const myComponents = [
     path: "word-counter",
     element: <Components.WordCounter />,
   },
+  {
+    name: "File Explorer",
+    path: "file-explorer",
+    element: <Components.FileExplorer />,
+  },
 ];

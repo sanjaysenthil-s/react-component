@@ -3,26 +3,24 @@ import Heading from "./shared/Heading";
 
 export default function WordCounter() {
   const [input, setInput] = useState<string>("");
-  const handleChange = (e: React.ChangeEvent<HTMLTextAreaElement>) => {
-    const value = e.target.value;
-    setInput(value);
-  };
-  const cleanedWords = input
+
+  const cleanInput = input
     .trim()
     .replace(/[^a-zA-Z\s]/g, "")
-    .toLowerCase()
-    .split(/\s+/);
+    .toLowerCase();
+  const cleanedWords = cleanInput ? cleanInput.split(/\s+/) : [];
   const wordFreq: Record<string, number> = {};
   cleanedWords.forEach(
     (word) => (wordFreq[word] = wordFreq[word] ? wordFreq[word] + 1 : 1),
   );
-
   return (
     <div className="flex flex-col items-center">
       <Heading title="Word Counter" />
       <textarea
         className="border-2 border-gray-200"
-        onChange={handleChange}
+        onChange={(e: React.ChangeEvent<HTMLTextAreaElement>) =>
+          setInput(e.target.value)
+        }
         value={input}
       />
       <h3 className="font-bold py-2">Word Frequencies</h3>
