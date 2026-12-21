@@ -39,3 +39,5 @@ export { default as StarRating } from "./Starrating";
 export { default as SortableList } from "./SortableList";
 export { default as WordCounter } from "./WordCounter";
 export { default as FileExplorer } from "./FileExplorer";
+export { default as NoInteraction } from "./NoInteraction";
+export { default as OTPInput } from "./OTPInput";

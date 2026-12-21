@@ -206,4 +206,14 @@ export const myComponents = [
     path: "file-explorer",
     element: <Components.FileExplorer />,
   },
+  {
+    name: "User-Interaction",
+    path: "user-interaction",
+    element: <Components.NoInteraction />,
+  },
+  {
+    name: "OTP-Input",
+    path: "otp-input",
+    element: <Components.OTPInput />,
+  },
 ];

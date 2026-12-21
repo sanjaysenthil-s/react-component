@@ -3,15 +3,14 @@ import Button from "./shared/Button";
 import Heading from "./shared/Heading";
 import { guessTheNumberFeedback } from "../utils/const";
 
+const generateRandomNum = () => Math.floor(Math.random() * 100 + 1);
+
 export default function GuessTheNumber() {
   const [data, setData] = useState<string>("");
-  const [randomNumber, setRandomNumber] = useState(() =>
-    Math.floor(Math.random() * 100 + 1),
-  );
+  const [randomNumber, setRandomNumber] = useState(generateRandomNum);
   const [feedback, setFeedback] = useState<string>("");
   const attemptRef = useRef<number>(0);
   const handleGuesstheNumber = () => {
-    const attempt = ++attemptRef.current;
     const guessNum = Number(data);
     if (
       data.trim() === "" ||
@@ -22,6 +21,7 @@ export default function GuessTheNumber() {
       setFeedback(guessTheNumberFeedback.invalid);
       return;
     }
+    const attempt = ++attemptRef.current;
     if (guessNum > randomNumber) {
       setFeedback(guessTheNumberFeedback.greater);
     } else if (guessNum < randomNumber) {
@@ -31,7 +31,7 @@ export default function GuessTheNumber() {
     }
   };
   const handleResetGame = () => {
-    setRandomNumber(0);
+    setRandomNumber(generateRandomNum);
     setData("");
     setFeedback("");
     attemptRef.current = 0;
