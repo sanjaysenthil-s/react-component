@@ -41,3 +41,4 @@ export { default as WordCounter } from "./WordCounter";
 export { default as FileExplorer } from "./FileExplorer";
 export { default as NoInteraction } from "./NoInteraction";
 export { default as OTPInput } from "./OTPInput";
+export { default as PinnedItems } from "./PinnedItems";

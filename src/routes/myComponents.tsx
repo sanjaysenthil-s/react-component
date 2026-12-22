@@ -216,4 +216,9 @@ export const myComponents = [
     path: "otp-input",
     element: <Components.OTPInput />,
   },
+  {
+    name: "Pinned Items",
+    path: "pinned-items",
+    element: <Components.PinnedItems />,
+  },
 ];
