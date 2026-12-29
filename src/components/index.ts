@@ -43,3 +43,4 @@ export { default as NoInteraction } from "./NoInteraction";
 export { default as OTPInput } from "./OTPInput";
 export { default as PinnedItems } from "./PinnedItems";
 export { default as Explorer } from "./Explorer";
+export { default as NotificationBell } from "./NotificationBell";

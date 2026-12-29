@@ -139,3 +139,47 @@ export const PinItems = [
   { id: 7, text: "Fix bug #234", pinned: false },
   { id: 8, text: "Review pull requests", pinned: false },
 ];
+export const notifications = [
+  {
+    id: 1,
+    title: "New Message",
+    message: "You have a new message from John",
+    timestamp: "2 minutes ago",
+    isRead: false,
+  },
+  {
+    id: 2,
+    title: "Order Update",
+    message: "Your order #12345 has been shipped",
+    timestamp: "1 hour ago",
+    isRead: false,
+  },
+  {
+    id: 3,
+    title: "Reminder",
+    message: "Don't forget about your meeting at 3 PM",
+    timestamp: "3 hours ago",
+    isRead: true,
+  },
+  {
+    id: 4,
+    title: "System Alert",
+    message: "Scheduled maintenance tonight at 2 AM",
+    timestamp: "5 hours ago",
+    isRead: false,
+  },
+  {
+    id: 5,
+    title: "Welcome",
+    message: "Welcome to our platform! Get started with these tips",
+    timestamp: "1 day ago",
+    isRead: true,
+  },
+  {
+    id: 6,
+    title: "Payment Received",
+    message: "Payment of $99.99 has been received",
+    timestamp: "2 days ago",
+    isRead: true,
+  },
+];

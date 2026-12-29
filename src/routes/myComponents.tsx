@@ -226,4 +226,9 @@ export const myComponents = [
     path: "explorer",
     element: <Components.Explorer />,
   },
+  {
+    name: "NotificationBell",
+    path: "notification-bell",
+    element: <Components.NotificationBell />,
+  },
 ];
