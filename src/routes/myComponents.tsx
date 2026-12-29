@@ -221,4 +221,9 @@ export const myComponents = [
     path: "pinned-items",
     element: <Components.PinnedItems />,
   },
+  {
+    name: "Explorer",
+    path: "explorer",
+    element: <Components.Explorer />,
+  },
 ];

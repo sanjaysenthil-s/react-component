@@ -42,3 +42,4 @@ export { default as FileExplorer } from "./FileExplorer";
 export { default as NoInteraction } from "./NoInteraction";
 export { default as OTPInput } from "./OTPInput";
 export { default as PinnedItems } from "./PinnedItems";
+export { default as Explorer } from "./Explorer";

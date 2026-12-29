@@ -5,6 +5,7 @@ import {
   ChevronDown,
   ChevronUp,
   FolderMinus,
+  FolderPen,
   FolderPlusIcon,
 } from "lucide-react";
 
@@ -17,68 +18,72 @@ interface FileExplorerNode {
 
 interface ListProps {
   data: FileExplorerNode[];
-  addNewNode: (parentId: number, name: string) => void;
+  addNewNode: (parentId: number) => void;
   deleteNode: (nodeId: number) => void;
+  renameNode: (parentId: number) => void;
 }
-
-const List = ({ data, addNewNode, deleteNode }: ListProps) => {
-  const [isOpen, setIsOpen] = useState<Record<string, boolean>>({});
-  const folderName = () => {
-    const name = prompt("Enter a Name");
-    return name !== null && name.trim().length > 0 ? name : "NO_Name";
-  };
+const List = ({ data, addNewNode, deleteNode, renameNode }: ListProps) => {
+  const [isExpand, setIsExpand] = useState<Record<string, boolean>>({});
   return (
-    <div className="pl-6 flex flex-col cursor-pointer">
+    <>
       {data.map((item) => (
-        <div key={item.id ?? item.name}>
-          <div className="flex">
-            {item.isFolder && (
+        <div key={item.id} className="flex flex-col ml-3">
+          <div className="flex flex-row  gap-x-1">
+            {item.isFolder && item.children && item.children.length > 0 && (
               <button
                 onClick={() =>
-                  setIsOpen((prev) => ({
+                  setIsExpand((prev) => ({
                     ...prev,
                     [item.name]: !prev[item.name],
                   }))
                 }
               >
-                {isOpen[item.name] ? <ChevronDown /> : <ChevronUp />}
+                {isExpand[item.name] ? <ChevronUp /> : <ChevronDown />}
               </button>
             )}
-            <div className="flex gap-x-2">
-              <p>{item.name}</p>
-              {item.isFolder && (
-                <button
-                  onClick={() =>
-                    item.id !== undefined && addNewNode(item.id, folderName())
-                  }
-                >
-                  <FolderPlusIcon size={18} />
-                </button>
-              )}
-              <button
+            <p>{item.name}</p>
+            {item.isFolder && (
+              <FolderPlusIcon
+                size={18}
+                onClick={() => item.id !== undefined && addNewNode(item.id)}
+              />
+            )}
+            {item.isFolder && (
+              <FolderMinus
+                size={18}
                 onClick={() => item.id !== undefined && deleteNode(item.id)}
-              >
-                <FolderMinus size={18} />
-              </button>
-            </div>
+              />
+            )}
+            {item.isFolder && (
+              <FolderPen
+                size={18}
+                onClick={() => item.id !== undefined && renameNode(item.id)}
+              />
+            )}
           </div>
 
-          {isOpen[item.name] && item.children && (
+          {isExpand[item.name] && item.children && (
             <List
               data={item.children}
               addNewNode={addNewNode}
               deleteNode={deleteNode}
+              renameNode={renameNode}
             />
           )}
         </div>
       ))}
-    </div>
+    </>
   );
 };
 
 export default function FileExporer() {
   const [data, setData] = useState<FileExplorerNode[]>(json);
-  const addNewNode = (parentId: number, name: string) => {
+
+  const handleAddNode = (parentId: number) => {
+    const name = prompt("Enter a name");
+    if (!name || name.trim().length === 0) {
+      return;
+    }
     const updateNode = (data: FileExplorerNode[]): FileExplorerNode[] => {
       return data.map((node) => {
         if (node.id === parentId) {
@@ -86,9 +91,42 @@ export default function FileExporer() {
             ...node,
             children: [
               ...(node.children ?? []),
-              { id: parentId + 0.1, isFolder: true, name: name, children: [] },
+              { id: parentId + 0.1, name, isFolder: true, children: [] },
             ],
           };
+        }
+        if (node?.children) {
+          return { ...node, children: updateNode(node.children) };
+        }
+        return node;
+      });
+    };
+    setData((prev) => updateNode(prev));
+  };
+
+  const handleDeleteNode = (parentId: number) => {
+    const updateNode = (data: FileExplorerNode[]): FileExplorerNode[] => {
+      return data
+        .filter((node) => node.id !== parentId)
+        .map((node) => {
+          if (node.children) {
+            return { ...node, children: updateNode(node.children) };
+          }
+          return node;
+        });
+    };
+    setData((prev) => updateNode(prev));
+  };
+
+  const handleRename = (parentId: number) => {
+    const name = prompt("Enter a name");
+    if (!name || name.trim().length === 0) {
+      return;
+    }
+    const updateNode = (data: FileExplorerNode[]): FileExplorerNode[] => {
+      return data.map((node) => {
+        if (node.id === parentId) {
+          return { ...node, name };
         }
         if (node.children) {
           return { ...node, children: updateNode(node.children) };
@@ -98,23 +136,15 @@ export default function FileExporer() {
     };
     setData((prev) => updateNode(prev));
   };
-  const deleteNode = (parentId: number) => {
-    const updateNode = (node: FileExplorerNode[]): FileExplorerNode[] => {
-      return node
-        .filter((item) => item.id !== parentId)
-        .map((item) => {
-          if (item.children) {
-            return { ...item, children: updateNode(item.children) };
-          }
-          return item;
-        });
-    };
-    setData((prev) => updateNode(prev));
-  };
   return (
     <div>
       <Heading title="File Explorer" />
-      <List data={data} addNewNode={addNewNode} deleteNode={deleteNode} />
+      <List
+        data={data}
+        addNewNode={handleAddNode}
+        deleteNode={handleDeleteNode}
+        renameNode={handleRename}
+      />
     </div>
   );
 }
