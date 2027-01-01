@@ -231,4 +231,9 @@ export const myComponents = [
     path: "notification-bell",
     element: <Components.NotificationBell />,
   },
+  {
+    name: "Toast",
+    path: "toast",
+    element: <Components.Toast />,
+  },
 ];
