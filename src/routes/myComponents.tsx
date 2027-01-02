@@ -236,4 +236,14 @@ export const myComponents = [
     path: "toast",
     element: <Components.Toast />,
   },
+  {
+    name: "Slugify",
+    path: "slugify",
+    element: <Components.Slugify />,
+  },
+  {
+    name: "List Sorter",
+    path: "list-sorter",
+    element: <Components.ListSorter />,
+  },
 ];

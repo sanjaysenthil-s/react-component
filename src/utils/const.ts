@@ -183,3 +183,14 @@ export const notifications = [
     isRead: true,
   },
 ];
+
+export const defaultFruits = [
+  "Banana",
+  "Apple",
+  "Cherry",
+  "Mango",
+  "Blueberry",
+  "Kiwi",
+  "Pineapple",
+  "Fig",
+];

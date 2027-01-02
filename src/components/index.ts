@@ -45,3 +45,5 @@ export { default as PinnedItems } from "./PinnedItems";
 export { default as Explorer } from "./Explorer";
 export { default as NotificationBell } from "./NotificationBell";
 export { default as Toast } from "./Toast";
+export { default as Slugify } from "./Slugify";
+export { default as ListSorter } from "./ListSorter";

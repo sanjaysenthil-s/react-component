@@ -81,3 +81,5 @@ npm test
 | 42  | Otp - Input               |
 | 43  | Notification bell         |
 | 44  | Toast                     |
+| 45  | slugify string            |
+| 46  | list sorter               |
